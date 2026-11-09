@@ -168,6 +168,12 @@ h3 { font-size: 1rem; }
     color: var(--muted);
 }
 
+.search-hint {
+    color: var(--muted);
+    font-size: 0.78rem;
+    font-style: italic;
+}
+
 .list-owner {
     margin: 1.5rem 0 0;
     font-size: 1.4rem;
